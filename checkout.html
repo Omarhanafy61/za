@@ -28,21 +28,39 @@
       action="https://formsubmit.co/ohanafy61@gmail.com"
       method="POST">
 
-  <!-- disable captcha -->
   <input type="hidden" name="_captcha" value="false">
 
-  <!-- subject -->
-  <input type="hidden" name="_subject" value="New ZA3TAR Order">
+  <input type="hidden"
+         name="_subject"
+         value="New ZA3TAR Order">
 
-  <!-- auto reply to customer -->
-  <input type="hidden" name="_autoresponse"
+  <input type="hidden"
+         name="_autoresponse"
          value="Your ZA3TAR order has been received successfully. We’ll contact you soon.">
 
+  <input type="hidden"
+         name="_next"
+         value="https://google.com">
 
-    <input type="text" name="name" placeholder="Full Name" required>
+  <input type="hidden" name="_captcha" value="false">
 
-    <input type="email" name="email" placeholder="Email" required>
+  <input type="hidden"
+         name="_subject"
+         value="New ZA3TAR Order">
 
+  <input type="hidden"
+         name="_autoresponse"
+         value="Your ZA3TAR order has been received successfully. We’ll contact you soon.">
+
+  <input type="text"
+         name="name"
+         placeholder="Full Name"
+         required>
+
+  <input type="email"
+         name="email"
+         placeholder="Email"
+         required>
     <input type="text" name="phone" placeholder="Phone" required>
 
     <textarea name="address" placeholder="Address" required></textarea>
@@ -340,11 +358,6 @@ function selectPayment(method){
   }
 }
 
-document.getElementById("checkoutForm").addEventListener("submit", function(){
-
-  localStorage.removeItem("cart");
-
-});
 
 loadCart();
 
